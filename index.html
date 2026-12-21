@@ -198,7 +198,6 @@
     display:flex;align-items:center;gap:16px;
     font-size:11px;font-weight:560;letter-spacing:.34em;color:var(--silver-mid);
   }
-  .hero-eyebrow .dot{width:4px;height:4px;background:var(--silver-mid);transform:rotate(45deg);opacity:.8}
 
   .hero-mark{display:inline-flex;flex-direction:column;align-items:stretch;margin-top:44px;line-height:1}
   .hero-mark .zm{
@@ -352,6 +351,16 @@
   .foot-links a:hover{color:#C6CEDD}
 
   /* ---------- Responsive ---------- */
+  @media (min-width:961px){
+    .site-header .wrap{
+      max-width:none;
+      padding-left:48px;padding-right:48px;
+      display:grid;grid-template-columns:1fr auto 1fr;
+    }
+    .site-header .brand{justify-self:start}
+    .site-header .site-nav{justify-self:center}
+    .site-header .nav-cta{justify-self:end;white-space:nowrap}
+  }
   @media (max-width:960px){
     .site-nav{display:none}
     .menu-toggle{display:inline-flex}
@@ -365,7 +374,6 @@
     .brand .b-sub{font-size:5.8px;letter-spacing:.36em;margin-right:-.36em}
     .hero{padding-top:112px;min-height:0}
     .hero-eyebrow{font-size:9.5px;letter-spacing:.22em;gap:10px}
-    .hero-eyebrow .dot,.hero-eyebrow .loc{display:none}
     .hero-mark{margin-top:34px}
     .hero-mark .zm{font-size:clamp(64px,20vw,96px)}
     .hero-mark .zs{font-size:clamp(11px,3.3vw,15px);letter-spacing:.84em;margin-right:-.84em;margin-top:16px}
@@ -465,7 +473,7 @@
   <div class="mobile-menu-foot">
     <a class="btn btn-solid" href="#contact">투자 문의 <span class="arr">→</span></a>
     <p class="mm-mail"><a href="mailto:zentcorporation@gmail.com">zentcorporation@gmail.com</a></p>
-    <p class="mm-loc">전라남도 여수시 · REPUBLIC OF KOREA</p>
+    <p class="mm-loc">전라남도 여수시</p>
   </div>
 </div>
 
@@ -473,7 +481,7 @@
   <!-- Hero -->
   <section class="hero" id="hero">
     <div class="wrap hero-inner">
-      <p class="hero-eyebrow"><span>GLOBAL INVESTMENT CORPORATION</span><span class="dot"></span><span class="loc">YEOSU · KOREA</span></p>
+      <p class="hero-eyebrow"><span>GLOBAL INVESTMENT CORPORATION</span></p>
       <div class="hero-mark" role="img" aria-label="ZENT CORPORATION">
         <span class="zm">ZENT</span>
         <span class="zs">CORPORATION</span>
@@ -627,7 +635,7 @@
       <h2>함께 나눌 이야기가 있으신가요?</h2>
       <p>투자 문의와 협업 제안은 아래 공식 이메일로 연락해 주십시오.</p>
       <a class="contact-mail" href="mailto:zentcorporation@gmail.com">zentcorporation@gmail.com <span class="arr">→</span></a>
-      <span class="contact-loc">전라남도 여수시 · REPUBLIC OF KOREA</span>
+      <span class="contact-loc">전라남도 여수시</span>
     </div>
     <span class="wm-bg" aria-hidden="true">ZENT</span>
   </section>
