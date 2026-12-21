@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>주식회사 젠트코퍼레이션 — ZENT CORPORATION | 글로벌 투자법인</title>
+<meta name="description" content="주식회사 젠트코퍼레이션(ZENT CORPORATION Co., Ltd.)은 '정점(zenith)'과 '중심(center)'에서 이름을 얻은 글로벌 투자법인입니다.">
+<meta name="theme-color" content="#0B1B3A">
+<link rel="canonical" href="https://zentcorp.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZENT CORPORATION">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="주식회사 젠트코퍼레이션 — ZENT CORPORATION">
+<meta property="og:description" content="‘정점(zenith)’과 ‘중심(center)’에서 이름을 얻은 글로벌 투자법인. 균형, 안정, 그리고 최고를 향한 투자.">
+<meta property="og:url" content="https://zentcorp.github.io/">
+<meta property="og:image" content="https://zentcorp.github.io/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZENT CORPORATION — 주식회사 젠트코퍼레이션">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="주식회사 젠트코퍼레이션 — ZENT CORPORATION">
+<meta name="twitter:description" content="‘정점(zenith)’과 ‘중심(center)’에서 이름을 얻은 글로벌 투자법인. 균형, 안정, 그리고 최고를 향한 투자.">
+<meta name="twitter:image" content="https://zentcorp.github.io/og-image.png">
+
+<!-- Icons -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "주식회사 젠트코퍼레이션",
+  "legalName": "ZENT CORPORATION Co., Ltd.",
+  "alternateName": "ZENT CORPORATION",
+  "url": "https://zentcorp.github.io/",
+  "logo": "https://zentcorp.github.io/apple-touch-icon.png",
+  "email": "zentcorporation@gmail.com",
+  "description": "‘정점(zenith)’과 ‘중심(center)’에서 이름을 얻은 글로벌 투자법인",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "전라남도",
+    "addressLocality": "여수시",
+    "addressCountry": "KR"
+  }
+}
+</script>
+<style>
+  @font-face{
+    font-family:'Pretendard Variable';
+    src:url('assets/fonts/PretendardVariable.woff2') format('woff2-variations');
+    font-weight:45 920; font-style:normal; font-display:swap;
+  }
+  :root{
+    --b950:#050E1F;
+    --b900:#0B1B3A;
+    --b850:#0C1F43;
+    --b800:#112A55;
+    --b700:#17376C;
+    --silver:#C9D1DF;
+    --silver-hi:#F0F3F8;
+    --silver-mid:#98A5BB;
+    --silver-dim:#7C8AA3;
+    --txt:#B2BDD0;
+    --txt-2:#93A0B7;
+    --line:rgba(198,208,224,.16);
+    --line-2:rgba(198,208,224,.30);
+    --max:1240px;
+    --sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  section[id]{scroll-margin-top:88px}
+  body{
+    font-family:var(--sans);
+    color:var(--txt);
+    background:var(--b900);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+    word-break:keep-all;
+  }
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 44px}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:fixed;top:0;left:0;right:0;z-index:20;
+    height:88px;
+    border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,rgba(5,14,31,.35),rgba(5,14,31,0));
+  }
+  .site-header::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:rgba(8,19,38,.88);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    opacity:0;transition:opacity .25s ease;
+  }
+  .site-header.is-scrolled::before{opacity:1}
+  .site-header .wrap{position:relative;z-index:1;height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .brand{display:inline-flex;flex-direction:column;align-items:stretch;color:var(--silver-hi);line-height:1}
+  .brand .b-main{font-size:21px;font-weight:620;letter-spacing:.17em;margin-right:-.17em;text-align:center}
+  .brand .b-sub{font-size:6.4px;font-weight:560;letter-spacing:.355em;margin-right:-.355em;margin-top:5px;text-align:center;color:var(--silver)}
+  .site-nav{display:flex;align-items:center;gap:34px}
+  .site-nav a{font-size:13.5px;font-weight:480;letter-spacing:.02em;color:#B9C4D7;transition:color .2s}
+  .site-nav a:hover{color:#fff}
+  .nav-cta{
+    display:inline-block;border:1px solid var(--line-2);
+    padding:11px 24px;font-size:11.5px;font-weight:540;letter-spacing:.2em;color:var(--silver-hi);
+    transition:background .2s,border-color .2s;
+  }
+  .nav-cta:hover{background:rgba(232,238,248,.09);border-color:rgba(214,222,236,.55)}
+  /* ---------- Mobile menu toggle & overlay ---------- */
+  .menu-toggle{
+    display:none;align-items:center;justify-content:center;
+    width:44px;height:44px;margin-right:-11px;padding:0;
+    background:none;border:0;cursor:pointer;color:var(--silver-hi);
+    -webkit-tap-highlight-color:transparent;
+  }
+  .menu-mark{display:block;width:22px;height:14px;position:relative}
+  .menu-mark::before,.menu-mark::after{
+    content:"";position:absolute;left:0;right:0;height:1px;background:currentColor;
+    transition:top .25s ease,bottom .25s ease,transform .25s ease;
+  }
+  .menu-mark::before{top:0}
+  .menu-mark::after{bottom:0}
+  .menu-toggle[aria-expanded="true"] .menu-mark::before{top:calc(50% - .5px);transform:rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] .menu-mark::after{bottom:auto;top:calc(50% - .5px);transform:rotate(-45deg)}
+
+  .mobile-menu{
+    position:fixed;inset:0;z-index:15;
+    display:flex;flex-direction:column;
+    padding:calc(70px + env(safe-area-inset-top)) 22px calc(30px + env(safe-area-inset-bottom));
+    background:
+      radial-gradient(560px 320px at 50% -10%, rgba(54,96,168,.42), transparent 65%),
+      linear-gradient(180deg,#0A1B3C 0%, #081326 100%);
+    overflow-y:auto;
+    visibility:hidden;opacity:0;pointer-events:none;
+    transition:opacity .28s ease, visibility 0s linear .28s;
+  }
+  .mobile-menu.is-open{visibility:visible;opacity:1;pointer-events:auto;transition:opacity .28s ease, visibility 0s}
+  .mobile-nav{margin-top:18px;border-top:1px solid var(--line-2)}
+  .mobile-nav a{
+    position:relative;display:grid;grid-template-columns:32px 1fr;column-gap:12px;align-items:baseline;
+    padding:21px 34px 21px 0;border-bottom:1px solid var(--line);
+  }
+  .mobile-nav a::after{
+    content:"→";position:absolute;right:2px;top:50%;transform:translateY(-50%);
+    font-size:15px;color:var(--silver-mid);
+  }
+  .mobile-nav .mm-no{grid-row:1 / span 2;font-size:11px;font-weight:560;letter-spacing:.2em;color:var(--silver-mid);padding-top:4px}
+  .mobile-nav .mm-ko{font-size:21px;font-weight:560;letter-spacing:.01em;color:#EEF1F7}
+  .mobile-nav .mm-en{margin-top:4px;font-size:10px;font-weight:540;letter-spacing:.26em;color:var(--silver-mid)}
+  .mobile-menu-foot{margin-top:auto;padding-top:38px}
+  .mobile-menu-foot .btn{width:100%}
+  .mobile-menu-foot .mm-mail{margin-top:16px;font-size:13.5px;letter-spacing:.02em;color:#C9D1DF}
+  .mobile-menu-foot .mm-mail a{border-bottom:1px solid rgba(200,210,228,.35);padding-bottom:2px}
+  .mobile-menu-foot .mm-loc{margin-top:8px;font-size:10px;font-weight:540;letter-spacing:.2em;color:var(--silver-mid)}
+  html.menu-open,html.menu-open body{overflow:hidden}
+  @media (min-width:961px){ .mobile-menu{display:none} }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    padding:150px 0 0;
+    display:flex;flex-direction:column;
+    background:
+      radial-gradient(1100px 560px at 50% -8%, rgba(54,96,168,.42), transparent 64%),
+      radial-gradient(800px 420px at 100% 100%, rgba(28,58,112,.30), transparent 60%),
+      linear-gradient(180deg,#0D2147 0%, #0B1B3A 58%, #09162F 100%);
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(90deg, rgba(200,212,232,.055) 1px, transparent 1px),
+      linear-gradient(180deg, rgba(200,212,232,.045) 1px, transparent 1px);
+    background-size:calc(100% / 12) 100%, 100% 168px;
+    -webkit-mask-image:radial-gradient(ellipse 78% 72% at 50% 38%, #000 30%, transparent 100%);
+    mask-image:radial-gradient(ellipse 78% 72% at 50% 38%, #000 30%, transparent 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;left:50%;top:0;width:1px;height:100%;
+    background:linear-gradient(180deg, transparent, rgba(205,216,234,.16) 18%, rgba(205,216,234,.05) 70%, transparent);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .hero-eyebrow{
+    display:flex;align-items:center;gap:16px;
+    font-size:11px;font-weight:560;letter-spacing:.34em;color:var(--silver-mid);
+  }
+  .hero-eyebrow .dot{width:4px;height:4px;background:var(--silver-mid);transform:rotate(45deg);opacity:.8}
+
+  .hero-mark{display:inline-flex;flex-direction:column;align-items:stretch;margin-top:44px;line-height:1}
+  .hero-mark .zm{
+    font-size:clamp(86px,10.8vw,158px);font-weight:620;letter-spacing:.13em;margin-right:-.13em;
+    line-height:.92;text-align:center;
+    background:linear-gradient(180deg,#F7F9FC 0%,#DAE1EC 30%,#A6B3C9 52%,#E6EBF3 70%,#BCC6D8 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 2px 14px rgba(0,0,0,.35));
+  }
+  .hero-mark .zs{
+    font-size:clamp(13px,2vw,29px);font-weight:520;letter-spacing:.86em;margin-right:-.86em;
+    margin-top:20px;text-align:center;color:#CBD3E1;
+  }
+  .hero-rule{width:1px;height:52px;margin:30px auto 26px;background:linear-gradient(180deg,rgba(206,216,234,.55),rgba(206,216,234,0))}
+  .hero h1{
+    font-size:clamp(25px,2.55vw,38px);font-weight:520;letter-spacing:.005em;line-height:1.4;color:#EFF2F8;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    max-width:640px;margin:18px auto 0;
+    font-size:17px;line-height:1.85;color:#A9B6CB;font-weight:400;
+  }
+  .hero-actions{display:flex;gap:14px;margin-top:34px;justify-content:center}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 32px;font-size:13.5px;font-weight:540;letter-spacing:.04em;transition:transform .2s,background .2s,border-color .2s,color .2s}
+  .btn-solid{
+    background:linear-gradient(180deg,#F2F5FA,#CFD7E4);color:#0B1B3A;
+    box-shadow:0 10px 26px rgba(0,0,0,.28);
+  }
+  .btn-solid:hover{background:linear-gradient(180deg,#FFFFFF,#DDE3EE);transform:translateY(-1px)}
+  .btn-ghost{border:1px solid var(--line-2);color:var(--silver-hi)}
+  .btn-ghost:hover{background:rgba(232,238,248,.08);border-color:rgba(214,222,236,.55)}
+  .btn .arr{font-size:15px;line-height:1}
+
+  .hero-values{
+    margin-top:auto;border-top:1px solid var(--line);
+    display:grid;grid-template-columns:repeat(3,1fr);
+    text-align:left;
+  }
+  .hero-values li{padding:24px 0 26px;display:flex;align-items:baseline;gap:14px}
+  .hero-values li + li{padding-left:34px;border-left:1px solid var(--line)}
+  .hero-values .v-no{font-size:11px;letter-spacing:.2em;color:var(--silver-mid);font-weight:560}
+  .hero-values .v-en{font-size:14.5px;letter-spacing:.26em;color:var(--silver-hi);font-weight:560}
+  .hero-values .v-ko{font-size:13px;color:var(--txt-2);margin-left:2px}
+
+  /* ---------- Sections ---------- */
+  .section{position:relative;padding:118px 0}
+  .kicker{display:inline-flex;align-items:center;gap:12px;font-size:11px;font-weight:600;letter-spacing:.3em;color:var(--silver-mid)}
+  .kicker::before{content:"";width:26px;height:1px;background:var(--silver-mid);opacity:.7}
+  .kicker.ko{letter-spacing:.24em}
+  h2.sec-title{
+    margin-top:22px;
+    font-size:clamp(29px,3.1vw,44px);font-weight:600;letter-spacing:-.012em;line-height:1.38;color:#EEF1F7;
+    text-wrap:balance;
+  }
+  .sec-sub{margin-top:16px;font-size:15px;line-height:1.8;color:var(--txt-2)}
+
+  /* About */
+  #about{border-top:1px solid var(--line);background:var(--b900)}
+  .about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:96px;align-items:start}
+  .about-left .name-latin{margin-top:34px;font-size:12px;letter-spacing:.34em;color:var(--silver-mid);font-weight:560}
+  .about-right p{font-size:16.5px;line-height:1.95;color:#B8C2D4}
+  .about-right p + p{margin-top:16px}
+  .about-right strong{color:#E7ECF4;font-weight:560}
+  .quote{
+    margin:34px 0 0;padding:6px 0 6px 26px;border-left:1px solid rgba(206,216,234,.42);
+    font-size:19px;line-height:1.65;color:#DDE4EF;font-weight:420;letter-spacing:.005em;
+  }
+  .defs{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:44px;border-top:1px solid var(--line)}
+  .defs .def{padding:24px 28px 4px 0}
+  .defs .def + .def{padding-left:32px;border-left:1px solid var(--line)}
+  .defs .d-en{font-size:13px;font-weight:600;letter-spacing:.3em;color:var(--silver-hi)}
+  .defs .d-ko{margin-top:10px;font-size:14.5px;color:#9FACC2;line-height:1.75}
+  .defs .d-ko b{color:#D7DEEA;font-weight:560;margin-right:6px}
+
+  /* Values */
+  #values{border-top:1px solid var(--line);background:linear-gradient(180deg,#0B1B3A 0%,#0E2145 52%,#0B1B3A 100%)}
+  .values-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+  .values-head .side{max-width:360px;font-size:14.5px;line-height:1.85;color:var(--txt-2);text-align:right;padding-bottom:6px}
+  .values-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:64px;border-top:1px solid var(--line-2)}
+  .value{padding:40px 40px 10px 0}
+  .value + .value{padding-left:40px;border-left:1px solid var(--line)}
+  .value .v-num{font-size:12px;letter-spacing:.22em;color:var(--silver-mid);font-weight:560}
+  .value .v-en{margin-top:26px;font-size:31px;font-weight:560;letter-spacing:.09em;color:var(--silver-hi);line-height:1}
+  .value .v-ko{margin-top:14px;font-size:15px;font-weight:520;color:#C4CDDC;letter-spacing:.08em}
+  .value p{margin-top:20px;font-size:15px;line-height:1.9;color:#A3B0C4}
+
+  /* Principles */
+  #principles{border-top:1px solid var(--line)}
+  .principles-list{margin-top:56px;border-top:1px solid var(--line-2)}
+  .principle{
+    display:grid;grid-template-columns:96px 300px 1fr;gap:32px;align-items:baseline;
+    padding:31px 0;border-bottom:1px solid var(--line);
+    transition:background .2s;
+  }
+  .principle .p-no{font-size:12px;letter-spacing:.22em;color:var(--silver-mid);font-weight:560}
+  .principle .p-title{font-size:20px;font-weight:560;color:#E9EDF5;letter-spacing:.01em}
+  .principle .p-title small{display:block;margin-top:6px;font-size:10.5px;letter-spacing:.26em;color:var(--silver-mid);font-weight:540}
+  .principle .p-desc{font-size:15.5px;line-height:1.85;color:#A8B4C8}
+
+  /* Overview */
+  #overview{border-top:1px solid var(--line);background:linear-gradient(180deg,#0B1B3A,#0A1935)}
+  .overview-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:96px;align-items:start}
+  .profile{margin-top:8px;border-top:1px solid var(--line-2)}
+  .profile .row{
+    display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:baseline;
+    padding:20px 0;border-bottom:1px solid var(--line);
+  }
+  .profile dt{font-size:11px;letter-spacing:.22em;color:var(--silver-mid);font-weight:560}
+  .profile dd{font-size:16px;color:#DFE5EF;line-height:1.6;font-weight:450}
+  .profile dd .en{display:block;font-size:13px;color:var(--txt-2);margin-top:4px;letter-spacing:.01em}
+  .profile dd a{color:#DFE5EF;border-bottom:1px solid rgba(200,210,228,.35);padding-bottom:2px;transition:border-color .2s,color .2s}
+  .profile dd a:hover{color:#fff;border-color:#fff}
+  .overview-left p{margin-top:22px;font-size:15.5px;line-height:1.9;color:#A8B4C8}
+  .overview-left .mini-mark{margin-top:46px;display:inline-flex;flex-direction:column;align-items:stretch;opacity:.9}
+  .overview-left .mini-mark .m-main{font-size:44px;font-weight:620;letter-spacing:.13em;margin-right:-.13em;line-height:1;text-align:center;color:#D6DDE9}
+  .overview-left .mini-mark .m-sub{font-size:8.5px;font-weight:540;letter-spacing:.56em;margin-right:-.56em;margin-top:9px;text-align:center;color:var(--silver-mid)}
+
+  /* Contact */
+  #contact{
+    position:relative;border-top:1px solid var(--line);overflow:hidden;text-align:center;
+    padding:132px 0 126px;
+    background:radial-gradient(760px 360px at 50% 100%, rgba(46,86,158,.40), transparent 68%), linear-gradient(180deg,#0B1B3A,#081326);
+  }
+  #contact .wm-bg{
+    position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);
+    font-size:clamp(120px,21vw,300px);font-weight:650;letter-spacing:.1em;line-height:1;white-space:nowrap;
+    color:transparent;-webkit-text-stroke:1px rgba(190,202,224,.10);
+    pointer-events:none;user-select:none;
+  }
+  #contact .inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
+  #contact h2{margin-top:22px;font-size:clamp(28px,3.4vw,48px);font-weight:600;color:#F0F3F8;letter-spacing:-.01em;line-height:1.35}
+  #contact p{margin-top:18px;font-size:16px;line-height:1.85;color:#AAB6CA;max-width:520px}
+  .contact-mail{
+    display:inline-flex;align-items:center;gap:14px;margin-top:40px;
+    padding:18px 34px;border:1px solid var(--line-2);
+    font-size:17px;letter-spacing:.03em;color:var(--silver-hi);font-weight:520;
+    background:rgba(255,255,255,.035);transition:background .2s,border-color .2s,transform .2s;
+  }
+  .contact-mail:hover{background:rgba(255,255,255,.09);border-color:rgba(224,231,243,.6);transform:translateY(-1px)}
+  .contact-mail .arr{font-size:17px;color:var(--silver-mid)}
+  .contact-loc{margin-top:26px;font-size:12px;letter-spacing:.24em;color:var(--silver-mid);font-weight:540}
+
+  /* Footer */
+  .site-footer{border-top:1px solid var(--line);background:var(--b950);padding:34px 0 38px}
+  .site-footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .foot-brand{display:flex;align-items:baseline;gap:14px;color:#C6CEDD}
+  .foot-brand b{font-size:14px;font-weight:620;letter-spacing:.18em}
+  .foot-brand span{font-size:9px;letter-spacing:.34em;color:var(--silver-mid)}
+  .foot-copy{font-size:11.5px;color:#6F7E98;letter-spacing:.02em;line-height:1.7}
+  .foot-links{display:flex;gap:22px;font-size:11.5px;color:#8291AA}
+  .foot-links a:hover{color:#C6CEDD}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:960px){
+    .site-nav{display:none}
+    .menu-toggle{display:inline-flex}
+    .nav-cta{display:none}
+  }
+  @media (max-width:820px){
+    .wrap{padding:0 22px}
+    section[id]{scroll-margin-top:70px}
+    .site-header{height:70px}
+    .brand .b-main{font-size:19px}
+    .brand .b-sub{font-size:5.8px;letter-spacing:.36em;margin-right:-.36em}
+    .hero{padding-top:112px;min-height:0}
+    .hero-eyebrow{font-size:9.5px;letter-spacing:.22em;gap:10px}
+    .hero-eyebrow .dot,.hero-eyebrow .loc{display:none}
+    .hero-mark{margin-top:34px}
+    .hero-mark .zm{font-size:clamp(64px,20vw,96px)}
+    .hero-mark .zs{font-size:clamp(11px,3.3vw,15px);letter-spacing:.84em;margin-right:-.84em;margin-top:16px}
+    .hero-rule{height:42px;margin:24px auto 22px}
+    .hero h1{font-size:23px;line-height:1.45;padding:0 4px}
+    .hero .lede{font-size:14.5px;line-height:1.85;margin-top:16px}
+    .hero-actions{margin-top:28px;width:100%;padding:0 4px}
+    .btn{flex:1;padding:14px 12px;font-size:13px}
+    .hero-values{margin-top:42px;grid-template-columns:1fr}
+    .hero-values li{padding:15px 0;gap:12px;align-items:baseline}
+    .hero-values li + li{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+    .hero-values .v-en{font-size:13px}
+    .hero-values .v-ko{font-size:12.5px;margin-left:auto}
+
+    .section{padding:76px 0}
+    h2.sec-title{font-size:27px;margin-top:18px}
+    .sec-sub{font-size:14px}
+
+    .about-grid{grid-template-columns:1fr;gap:34px}
+    .about-left .name-latin{margin-top:20px}
+    .about-right p{font-size:15px;line-height:1.9}
+    .quote{font-size:16px;padding-left:18px;margin-top:26px;line-height:1.65}
+    .defs{margin-top:32px;grid-template-columns:1fr}
+    .defs .def{padding:18px 0 18px}
+    .defs .def + .def{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+
+    .values-head{flex-direction:column;align-items:flex-start;gap:22px}
+    .values-head .side{text-align:left;padding-bottom:0}
+    .values-grid{grid-template-columns:1fr;margin-top:36px}
+    .value{padding:28px 0 26px}
+    .value + .value{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+    .value .v-en{font-size:26px;margin-top:16px}
+    .value p{font-size:14px;margin-top:14px}
+
+    .principles-list{margin-top:34px}
+    .principle{grid-template-columns:44px 1fr;gap:6px 14px;padding:24px 0}
+    .principle .p-no{grid-row:1;font-size:11px}
+    .principle .p-title{grid-column:2;font-size:17px}
+    .principle .p-desc{grid-column:2;font-size:14px;margin-top:4px}
+
+    .overview-grid{grid-template-columns:1fr;gap:34px}
+    .profile .row{grid-template-columns:96px 1fr;gap:14px;padding:16px 0}
+    .profile dd{font-size:14.5px}
+    .overview-left .mini-mark .m-main{font-size:36px}
+    .overview-left .mini-mark .m-sub{font-size:7.2px}
+    .overview-left .mini-mark{margin-top:12px}
+
+    #contact{padding:84px 0 80px}
+    #contact h2{font-size:27px}
+    #contact p{font-size:14.5px}
+    .contact-mail{margin-top:30px;padding:15px 20px;font-size:14px;letter-spacing:0;width:100%;justify-content:center}
+    .contact-loc{font-size:10.5px;letter-spacing:.16em}
+
+    .site-footer .wrap{flex-direction:column;align-items:flex-start;gap:14px;padding-top:6px}
+    .foot-links{gap:18px}
+  }
+
+  /* ---------- Focus & motion ---------- */
+  a:focus-visible,button:focus-visible{outline:1px solid rgba(214,222,236,.6);outline-offset:3px}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .mobile-menu,.menu-mark::before,.menu-mark::after,.site-header::before{transition:none}
+  }
+</style>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="ZENT CORPORATION 홈">
+      <span class="b-main">ZENT</span>
+      <span class="b-sub">CORPORATION</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="#about">회사 소개</a>
+      <a href="#values">핵심 가치</a>
+      <a href="#principles">투자 원칙</a>
+      <a href="#overview">법인 개요</a>
+      <a href="#contact">문의</a>
+    </nav>
+    <a class="nav-cta" href="#contact">CONTACT</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu">
+      <span class="menu-mark" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mobile-nav" aria-label="모바일 메뉴">
+    <a href="#about"><span class="mm-no">01</span><span class="mm-ko">회사 소개</span><span class="mm-en">ABOUT ZENT</span></a>
+    <a href="#values"><span class="mm-no">02</span><span class="mm-ko">핵심 가치</span><span class="mm-en">CORE VALUES</span></a>
+    <a href="#principles"><span class="mm-no">03</span><span class="mm-ko">투자 원칙</span><span class="mm-en">INVESTMENT PRINCIPLES</span></a>
+    <a href="#overview"><span class="mm-no">04</span><span class="mm-ko">법인 개요</span><span class="mm-en">CORPORATE PROFILE</span></a>
+    <a href="#contact"><span class="mm-no">05</span><span class="mm-ko">문의</span><span class="mm-en">CONTACT</span></a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a class="btn btn-solid" href="#contact">투자 문의 <span class="arr">→</span></a>
+    <p class="mm-mail"><a href="mailto:zentcorporation@gmail.com">zentcorporation@gmail.com</a></p>
+    <p class="mm-loc">전라남도 여수시 · REPUBLIC OF KOREA</p>
+  </div>
+</div>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <p class="hero-eyebrow"><span>GLOBAL INVESTMENT CORPORATION</span><span class="dot"></span><span class="loc">YEOSU · KOREA</span></p>
+      <div class="hero-mark" role="img" aria-label="ZENT CORPORATION">
+        <span class="zm">ZENT</span>
+        <span class="zs">CORPORATION</span>
+      </div>
+      <span class="hero-rule" aria-hidden="true"></span>
+      <h1>균형과 안정, 그리고 최고를 향한 투자</h1>
+      <p class="lede">주식회사 젠트코퍼레이션은 ‘정점(zenith)’과 ‘중심(center)’에서 이름을 얻은 글로벌 투자법인입니다. 흔들리지 않는 중심과 더 높은 기준을 함께 지향합니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#contact">투자 문의 <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#about">회사 소개 보기</a>
+      </div>
+      <ul class="hero-values">
+        <li><span class="v-no">01</span><span class="v-en">BALANCE</span><span class="v-ko">균형</span></li>
+        <li><span class="v-no">02</span><span class="v-en">STABILITY</span><span class="v-ko">안정</span></li>
+        <li><span class="v-no">03</span><span class="v-en">EXCELLENCE</span><span class="v-ko">최고</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div class="about-left">
+        <span class="kicker">01 — ABOUT ZENT</span>
+        <h2 class="sec-title">정점과 중심 사이,<br>젠트의 이름</h2>
+        <p class="name-latin">ZENITH × CENTER</p>
+      </div>
+      <div class="about-right">
+        <p>주식회사 젠트코퍼레이션의 공식 영문 법인명은 <strong>ZENT CORPORATION Co., Ltd.</strong>이며, 글로벌 투자법인(Global Investment Corporation)입니다. ‘ZENT’라는 이름은 가장 높은 곳을 뜻하는 정점(zenith)과, 어느 쪽으로도 기울지 않는 중심(center)을 하나로 합친 데서 비롯되었습니다.</p>
+        <p>높은 곳을 향하는 시선은 기준을 세우고, 중심을 지키는 태도는 판단을 흔들림 없이 만듭니다. 젠트코퍼레이션은 이 두 가지를 바탕으로 균형, 안정, 그리고 최고의 가치를 추구합니다.</p>
+        <blockquote class="quote">“ZENT, inspired by ‘Zenith’ and ‘Center,’ represents balance, stability, and excellence.”</blockquote>
+        <p style="margin-top:22px">젠트(Zent)는 ‘정점(zenith)’과 ‘중심(center)’에서 고안된 이름으로, 균형, 안정, 최고를 상징합니다.</p>
+        <div class="defs">
+          <div class="def">
+            <div class="d-en">ZENITH</div>
+            <p class="d-ko"><b>정점</b>가장 높은 곳, 도달하고자 하는 기준.</p>
+          </div>
+          <div class="def">
+            <div class="d-en">CENTER</div>
+            <p class="d-ko"><b>중심</b>어느 쪽으로도 기울지 않는 균형의 축.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="section" id="values">
+    <div class="wrap">
+      <div class="values-head">
+        <div>
+          <span class="kicker">02 — CORE VALUES</span>
+          <h2 class="sec-title">세 가지 기준</h2>
+        </div>
+        <p class="side">모든 판단의 출발점이 되는 세 가지 가치. 젠트코퍼레이션은 균형 위에서 안정을 지키고, 안정 위에서 최고를 향합니다.</p>
+      </div>
+      <div class="values-grid">
+        <article class="value">
+          <span class="v-num">01</span>
+          <h3 class="v-en">BALANCE</h3>
+          <p class="v-ko">균형</p>
+          <p>수익과 위험, 성장과 안정 사이의 균형을 먼저 살핍니다. 어느 한쪽으로 치우치지 않는 판단이 오래 가는 투자의 출발점입니다.</p>
+        </article>
+        <article class="value">
+          <span class="v-num">02</span>
+          <h3 class="v-en">STABILITY</h3>
+          <p class="v-ko">안정</p>
+          <p>작은 변동에도 흔들리지 않는 중심을 지킵니다. 검증되지 않은 기대보다, 확인된 근거와 리스크 관리를 앞세웁니다.</p>
+        </article>
+        <article class="value">
+          <span class="v-num">03</span>
+          <h3 class="v-en">EXCELLENCE</h3>
+          <p class="v-ko">최고</p>
+          <p>정점을 향한 기준을 멈추지 않습니다. 더 나은 선택을 위해 끊임없이 살피고, 스스로의 판단에 만족하지 않습니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles -->
+  <section class="section" id="principles">
+    <div class="wrap">
+      <span class="kicker">03 — INVESTMENT PRINCIPLES</span>
+      <h2 class="sec-title">투자 원칙</h2>
+      <div class="principles-list">
+        <div class="principle">
+          <span class="p-no">01</span>
+          <h3 class="p-title">장기적 시각<small>LONG-TERM HORIZON</small></h3>
+          <p class="p-desc">단기적인 변동보다 긴 호흡의 가치를 봅니다. 시간이 지나야 드러나는 가치를 알아보는 눈을 우선합니다.</p>
+        </div>
+        <div class="principle">
+          <span class="p-no">02</span>
+          <h3 class="p-title">리스크 우선<small>RISK FIRST</small></h3>
+          <p class="p-desc">수익을 쫓기 전에, 잃을 수 있는 것을 먼저 점검합니다. 감당할 수 있는 위험만이 의미 있는 투자입니다.</p>
+        </div>
+        <div class="principle">
+          <span class="p-no">03</span>
+          <h3 class="p-title">근거 기반<small>EVIDENCE-BASED</small></h3>
+          <p class="p-desc">소문과 기대가 아닌, 데이터와 1차 자료로 판단합니다. 확인되지 않은 정보는 판단의 근거로 삼지 않습니다.</p>
+        </div>
+        <div class="principle">
+          <span class="p-no">04</span>
+          <h3 class="p-title">분산과 균형<small>DIVERSIFICATION</small></h3>
+          <p class="p-desc">하나의 선택에 기대지 않는 포트폴리오를 지향합니다. 서로 다른 축을 함께 세우는 것이 균형의 실천입니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section class="section" id="overview">
+    <div class="wrap overview-grid">
+      <div class="overview-left">
+        <span class="kicker">04 — CORPORATE PROFILE</span>
+        <h2 class="sec-title">법인 개요</h2>
+        <p>주식회사 젠트코퍼레이션은 대한민국 전라남도 여수시에 자리한 글로벌 투자법인입니다.</p>
+        <div class="mini-mark" role="img" aria-label="ZENT CORPORATION">
+          <span class="m-main">ZENT</span>
+          <span class="m-sub">CORPORATION</span>
+        </div>
+      </div>
+      <dl class="profile">
+        <div class="row">
+          <dt>법인명</dt>
+          <dd>주식회사 젠트코퍼레이션<span class="en">ZENT CORPORATION Co., Ltd.</span></dd>
+        </div>
+        <div class="row">
+          <dt>구분</dt>
+          <dd>글로벌 투자법인<span class="en">Global Investment Corporation</span></dd>
+        </div>
+        <div class="row">
+          <dt>대표이사</dt>
+          <dd>조성균<span class="en">Cho Seong Kyun · CEO</span></dd>
+        </div>
+        <div class="row">
+          <dt>소재지</dt>
+          <dd>전라남도 여수시<span class="en">Yeosu-si, Jeollanam-do, Republic of Korea</span></dd>
+        </div>
+        <div class="row">
+          <dt>이메일</dt>
+          <dd><a href="mailto:zentcorporation@gmail.com">zentcorporation@gmail.com</a></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="inner wrap">
+      <span class="kicker">05 — CONTACT</span>
+      <h2>함께 나눌 이야기가 있으신가요?</h2>
+      <p>투자 문의와 협업 제안은 아래 공식 이메일로 연락해 주십시오.</p>
+      <a class="contact-mail" href="mailto:zentcorporation@gmail.com">zentcorporation@gmail.com <span class="arr">→</span></a>
+      <span class="contact-loc">전라남도 여수시 · REPUBLIC OF KOREA</span>
+    </div>
+    <span class="wm-bg" aria-hidden="true">ZENT</span>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-brand"><b>ZENT</b><span>CORPORATION</span></div>
+    <p class="foot-copy">주식회사 젠트코퍼레이션 · ZENT CORPORATION Co., Ltd. · 대표이사 조성균 · 전라남도 여수시<br>© 2026 ZENT CORPORATION Co., Ltd. All rights reserved.</p>
+    <div class="foot-links">
+      <a href="#about">회사 소개</a>
+      <a href="#principles">투자 원칙</a>
+      <a href="#contact">문의</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var header = document.querySelector('.site-header');
+  var toggle = document.getElementById('menuToggle');
+  var menu = document.getElementById('mobileMenu');
+  var root = document.documentElement;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Sticky header backdrop */
+  function onScroll() {
+    header.classList.toggle('is-scrolled', window.scrollY > 24);
+  }
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* Mobile menu open / close */
+  function setMenu(open) {
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    menu.classList.toggle('is-open', open);
+    menu.setAttribute('aria-hidden', open ? 'false' : 'true');
+    root.classList.toggle('menu-open', open);
+    if (open) {
+      var first = menu.querySelector('a');
+      if (first) { try { first.focus({ preventScroll: true }); } catch (err) { first.focus(); } }
+    } else if (menu.contains(document.activeElement)) {
+      try { toggle.focus({ preventScroll: true }); } catch (err) { toggle.focus(); }
+    }
+  }
+  toggle.addEventListener('click', function () {
+    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 960 && toggle.getAttribute('aria-expanded') === 'true') setMenu(false);
+  });
+
+  /* Smooth anchor scrolling (also closes the mobile menu) */
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var id = link.getAttribute('href');
+      if (!id || id.length < 2) return;
+      var target = document.getElementById(id.slice(1));
+      if (!target) return;
+      e.preventDefault();
+      if (toggle.getAttribute('aria-expanded') === 'true') setMenu(false);
+      var behavior = reduceMotion.matches ? 'auto' : 'smooth';
+      if (id === '#top') {
+        window.scrollTo({ top: 0, behavior: behavior });
+      } else {
+        target.scrollIntoView({ behavior: behavior, block: 'start' });
+      }
+      if (history.replaceState) history.replaceState(null, '', id);
+    });
+  });
+})();
+</script>
+</body>
+</html>
