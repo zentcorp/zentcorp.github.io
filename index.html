@@ -132,16 +132,16 @@
   .nav-right{display:flex;align-items:center;gap:12px}
   /* PC 버전 모드(html.pc-mode)에서만 보이는 상단 '모바일' 복귀 버튼 — 절제된 임페리얼 블루/실버 */
   .view-switch-top{
-    display:none;align-items:center;justify-content:center;gap:8px;
-    min-height:40px;padding:0 18px 0 14px;border:1px solid var(--line-2);border-radius:2px;
+    display:none;align-items:center;justify-content:center;gap:10px;
+    min-height:52px;padding:0 24px 0 20px;border:1px solid var(--line-2);border-radius:2px;
     background:linear-gradient(180deg,rgba(23,55,108,.72),rgba(11,27,58,.72));
-    font-family:inherit;font-size:13px;font-weight:540;letter-spacing:.06em;line-height:1;
+    font-family:inherit;font-size:17px;font-weight:560;letter-spacing:.05em;line-height:1;
     color:var(--silver);white-space:nowrap;cursor:pointer;
     -webkit-tap-highlight-color:transparent;
     transition:color .2s,border-color .2s,background .2s;
   }
   .view-switch-top:hover{color:var(--silver-hi);border-color:rgba(214,222,236,.55);background:linear-gradient(180deg,rgba(30,70,134,.82),rgba(17,42,85,.82))}
-  .view-switch-top .vs-ico{width:14px;height:14px;flex:none}
+  .view-switch-top .vs-ico{width:20px;height:20px;flex:none}
   html.pc-mode .view-switch-top{display:inline-flex}
   /* ---------- Mobile menu toggle & overlay ---------- */
   .menu-toggle{
@@ -396,7 +396,8 @@
   .view-switch:hover{color:var(--silver-hi);border-color:var(--line-2);background:rgba(232,238,248,.04)}
   .view-switch .vs-ico{display:none;width:14px;height:14px;flex:none}
   .view-switch .vs-ico-pc{display:block}
-  html.pc-mode .view-switch{font-size:13px;min-height:40px;padding:0 18px;color:var(--silver);border-color:var(--line-2)}
+  html.pc-mode .view-switch{font-size:17px;font-weight:560;min-height:52px;gap:10px;padding:0 24px 0 20px;color:var(--silver);border-color:var(--line-2)}
+  html.pc-mode .view-switch .vs-ico{width:20px;height:20px}
   html.pc-mode .view-switch .vs-ico-pc{display:none}
   html.pc-mode .view-switch .vs-ico-mo{display:block}
   html.pc-mode .site-footer .foot-bottom{display:flex}
@@ -501,9 +502,9 @@
     </nav>
     <div class="nav-right">
       <a class="nav-cta" href="#contact">CONTACT</a>
-      <button class="view-switch-top" id="viewSwitchTop" type="button" aria-label="모바일 버전으로 보기">
+      <button class="view-switch-top" id="viewSwitchTop" type="button" aria-label="모바일 버전 보기">
         <svg class="vs-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M10.5 18.5h3"/></svg>
-        <span>모바일</span>
+        <span>모바일 버전 보기</span>
       </button>
     </div>
     <button class="menu-toggle" id="menuToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu">
