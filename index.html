@@ -198,8 +198,7 @@
     display:flex;align-items:center;gap:16px;
     font-size:11px;font-weight:560;letter-spacing:.34em;color:var(--silver-mid);
   }
-  .hero-stage{display:flex;flex-direction:column;align-items:center;width:100%}
-  .hero-brand,.hero-copy{display:flex;flex-direction:column;align-items:center;width:100%}
+  .hero-eyebrow .dot{width:4px;height:4px;background:var(--silver-mid);transform:rotate(45deg);opacity:.8}
 
   .hero-mark{display:inline-flex;flex-direction:column;align-items:stretch;margin-top:44px;line-height:1}
   .hero-mark .zm{
@@ -353,28 +352,6 @@
   .foot-links a:hover{color:#C6CEDD}
 
   /* ---------- Responsive ---------- */
-  @media (min-width:961px){
-    .hero-stage{
-      flex:1;
-      display:grid;grid-template-columns:1fr 1fr;align-items:center;
-      column-gap:clamp(48px,5.5vw,88px);
-      padding:40px 0 56px;text-align:left;
-    }
-    .hero-brand{align-items:flex-start}
-    .hero-copy{align-items:flex-start;text-align:left}
-    .hero-mark{
-      margin-top:30px;width:100%;max-width:560px;aspect-ratio:90/50;
-      justify-content:center;padding:0 clamp(16px,3.4vw,46px);
-      border:1px solid var(--line-2);
-      background:linear-gradient(145deg,rgba(255,255,255,.055) 0%,rgba(255,255,255,.012) 46%,rgba(255,255,255,.035) 100%);
-      box-shadow:0 24px 60px rgba(2,8,20,.35),inset 0 1px 0 rgba(255,255,255,.08);
-    }
-    .hero-mark .zm{font-size:clamp(72px,8.6vw,132px)}
-    .hero-mark .zs{font-size:clamp(11.5px,1.55vw,24px);margin-top:clamp(14px,1.5vw,20px)}
-    .hero-rule{display:none}
-    .hero .lede{max-width:520px;margin-left:0;margin-right:0}
-    .hero-actions{justify-content:flex-start}
-  }
   @media (max-width:960px){
     .site-nav{display:none}
     .menu-toggle{display:inline-flex}
@@ -388,6 +365,7 @@
     .brand .b-sub{font-size:5.8px;letter-spacing:.36em;margin-right:-.36em}
     .hero{padding-top:112px;min-height:0}
     .hero-eyebrow{font-size:9.5px;letter-spacing:.22em;gap:10px}
+    .hero-eyebrow .dot,.hero-eyebrow .loc{display:none}
     .hero-mark{margin-top:34px}
     .hero-mark .zm{font-size:clamp(64px,20vw,96px)}
     .hero-mark .zs{font-size:clamp(11px,3.3vw,15px);letter-spacing:.84em;margin-right:-.84em;margin-top:16px}
@@ -487,7 +465,7 @@
   <div class="mobile-menu-foot">
     <a class="btn btn-solid" href="#contact">투자 문의 <span class="arr">→</span></a>
     <p class="mm-mail"><a href="mailto:zentcorporation@gmail.com">zentcorporation@gmail.com</a></p>
-    <p class="mm-loc">전라남도 여수시</p>
+    <p class="mm-loc">전라남도 여수시 · REPUBLIC OF KOREA</p>
   </div>
 </div>
 
@@ -495,23 +473,17 @@
   <!-- Hero -->
   <section class="hero" id="hero">
     <div class="wrap hero-inner">
-      <div class="hero-stage">
-        <div class="hero-brand">
-          <p class="hero-eyebrow"><span>GLOBAL INVESTMENT CORPORATION</span></p>
-          <div class="hero-mark" role="img" aria-label="ZENT CORPORATION">
-            <span class="zm">ZENT</span>
-            <span class="zs">CORPORATION</span>
-          </div>
-        </div>
-        <div class="hero-copy">
-          <span class="hero-rule" aria-hidden="true"></span>
-          <h1>균형과 안정, 그리고 최고를 향한 투자</h1>
-          <p class="lede">주식회사 젠트코퍼레이션은 ‘정점(zenith)’과 ‘중심(center)’에서 이름을 얻은 글로벌 투자법인입니다. 흔들리지 않는 중심과 더 높은 기준을 함께 지향합니다.</p>
-          <div class="hero-actions">
-            <a class="btn btn-solid" href="#contact">투자 문의 <span class="arr">→</span></a>
-            <a class="btn btn-ghost" href="#about">회사 소개 보기</a>
-          </div>
-        </div>
+      <p class="hero-eyebrow"><span>GLOBAL INVESTMENT CORPORATION</span><span class="dot"></span><span class="loc">YEOSU · KOREA</span></p>
+      <div class="hero-mark" role="img" aria-label="ZENT CORPORATION">
+        <span class="zm">ZENT</span>
+        <span class="zs">CORPORATION</span>
+      </div>
+      <span class="hero-rule" aria-hidden="true"></span>
+      <h1>균형과 안정, 그리고 최고를 향한 투자</h1>
+      <p class="lede">주식회사 젠트코퍼레이션은 ‘정점(zenith)’과 ‘중심(center)’에서 이름을 얻은 글로벌 투자법인입니다. 흔들리지 않는 중심과 더 높은 기준을 함께 지향합니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#contact">투자 문의 <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#about">회사 소개 보기</a>
       </div>
       <ul class="hero-values">
         <li><span class="v-no">01</span><span class="v-en">BALANCE</span><span class="v-ko">균형</span></li>
@@ -655,7 +627,7 @@
       <h2>함께 나눌 이야기가 있으신가요?</h2>
       <p>투자 문의와 협업 제안은 아래 공식 이메일로 연락해 주십시오.</p>
       <a class="contact-mail" href="mailto:zentcorporation@gmail.com">zentcorporation@gmail.com <span class="arr">→</span></a>
-      <span class="contact-loc">전라남도 여수시</span>
+      <span class="contact-loc">전라남도 여수시 · REPUBLIC OF KOREA</span>
     </div>
     <span class="wm-bg" aria-hidden="true">ZENT</span>
   </section>
