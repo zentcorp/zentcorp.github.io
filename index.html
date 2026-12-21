@@ -129,6 +129,20 @@
     transition:background .2s,border-color .2s;
   }
   .nav-cta:hover{background:rgba(232,238,248,.09);border-color:rgba(214,222,236,.55)}
+  .nav-right{display:flex;align-items:center;gap:12px}
+  /* PC 버전 모드(html.pc-mode)에서만 보이는 상단 '모바일' 복귀 버튼 — 절제된 임페리얼 블루/실버 */
+  .view-switch-top{
+    display:none;align-items:center;justify-content:center;gap:8px;
+    min-height:40px;padding:0 18px 0 14px;border:1px solid var(--line-2);border-radius:2px;
+    background:linear-gradient(180deg,rgba(23,55,108,.72),rgba(11,27,58,.72));
+    font-family:inherit;font-size:13px;font-weight:540;letter-spacing:.06em;line-height:1;
+    color:var(--silver);white-space:nowrap;cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+    transition:color .2s,border-color .2s,background .2s;
+  }
+  .view-switch-top:hover{color:var(--silver-hi);border-color:rgba(214,222,236,.55);background:linear-gradient(180deg,rgba(30,70,134,.82),rgba(17,42,85,.82))}
+  .view-switch-top .vs-ico{width:14px;height:14px;flex:none}
+  html.pc-mode .view-switch-top{display:inline-flex}
   /* ---------- Mobile menu toggle & overlay ---------- */
   .menu-toggle{
     display:none;align-items:center;justify-content:center;
@@ -391,6 +405,7 @@
   @media (max-width:960px){
     .site-nav{display:none}
     .menu-toggle{display:inline-flex}
+    .nav-right{display:none}
     .nav-cta{display:none}
     .site-footer .foot-bottom{display:flex}
   }
@@ -465,7 +480,7 @@
   a:focus-visible,button:focus-visible{outline:1px solid rgba(214,222,236,.6);outline-offset:3px}
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto}
-    .mobile-menu,.menu-mark::before,.menu-mark::after,.site-header::before,.view-switch{transition:none}
+    .mobile-menu,.menu-mark::before,.menu-mark::after,.site-header::before,.view-switch,.view-switch-top{transition:none}
   }
 </style>
 </head>
@@ -484,7 +499,13 @@
       <a href="#overview">법인 개요</a>
       <a href="#contact">문의</a>
     </nav>
-    <a class="nav-cta" href="#contact">CONTACT</a>
+    <div class="nav-right">
+      <a class="nav-cta" href="#contact">CONTACT</a>
+      <button class="view-switch-top" id="viewSwitchTop" type="button" aria-label="모바일 버전으로 보기">
+        <svg class="vs-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M10.5 18.5h3"/></svg>
+        <span>모바일</span>
+      </button>
+    </div>
     <button class="menu-toggle" id="menuToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu">
       <span class="menu-mark" aria-hidden="true"></span>
     </button>
@@ -734,6 +755,7 @@
 
   /* PC / Mobile view switch — swaps the viewport meta and remembers the choice in localStorage */
   var viewSwitch = document.getElementById('viewSwitch');
+  var viewSwitchTop = document.getElementById('viewSwitchTop');
   var viewportMeta = document.querySelector('meta[name="viewport"]');
   var viewLabel = viewSwitch.querySelector('.vs-label');
   var VIEW_MOBILE = 'width=device-width, initial-scale=1.0, viewport-fit=cover';
@@ -747,12 +769,14 @@
   }
   applyViewMode(root.classList.contains('pc-mode'));
 
-  viewSwitch.addEventListener('click', function () {
+  function toggleViewMode() {
     var toPc = !root.classList.contains('pc-mode');
     if (toPc && toggle.getAttribute('aria-expanded') === 'true') setMenu(false);
     applyViewMode(toPc);
     try { localStorage.setItem('zent_view_mode', toPc ? 'pc' : 'mobile'); } catch (err) {}
-  });
+  }
+  viewSwitch.addEventListener('click', toggleViewMode);
+  if (viewSwitchTop) viewSwitchTop.addEventListener('click', toggleViewMode);
 
   /* Smooth anchor scrolling (also closes the mobile menu) */
   document.querySelectorAll('a[href^="#"]').forEach(function (link) {
