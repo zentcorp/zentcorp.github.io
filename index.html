@@ -206,10 +206,11 @@
   }
   .hero-inner{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;text-align:center}
   .hero-eyebrow{
-    display:flex;align-items:center;gap:16px;margin-top:26px;margin-bottom:24px;
+    display:flex;align-items:center;justify-content:center;gap:16px;margin-top:26px;margin-bottom:24px;
     font-size:11px;font-weight:560;letter-spacing:.34em;color:var(--silver-mid);
   }
   .hero-eyebrow .dot{width:4px;height:4px;background:var(--silver-mid);transform:rotate(45deg);opacity:.8}
+  .hero-eyebrow span{white-space:nowrap}
 
   .hero-mark{display:inline-flex;flex-direction:column;align-items:stretch;margin-top:8px;line-height:1}
   .hero-mark .zm{
@@ -255,6 +256,11 @@
   .hero-values .v-ko{font-size:13px;color:var(--txt-2);margin-left:2px}
   /* PC 버전 모드(폰에서 데스크톱 폭 1280): 100vh가 레이아웃 높이(약 2800px)로 늘어나지 않도록 데스크톱 화면과 같은 높이감으로 맞춘다 */
   html.pc-mode .hero{min-height:0}
+
+  /* 2-B 히어로 공통 뼈대: 모바일(<=820px)은 기존 세로 1단 중앙 정렬 그대로, >820px에서 좌우 2단으로 전환 */
+  .hero-cols{display:flex;flex-direction:column;align-items:center;width:100%}
+  .hero-left{display:flex;flex-direction:column;align-items:center;min-width:0}
+  .hero-right{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;width:100%}
 
   /* ---------- Sections ---------- */
   .section{position:relative;padding:118px 0}
@@ -473,6 +479,23 @@
     .hero-mark .zs{letter-spacing:.646em;margin-right:-.646em}
   }
 
+  /* ---------- PC 2-B: 좌우 2단 히어로 + 오른쪽 컬럼 가운데 정렬 (html.pc-mode는 레이아웃 폭 1280px이라 이 미디어 쿼리가 그대로 적용된다) ---------- */
+  @media (min-width:821px){
+    .hero{padding:88px 0 0}
+    .hero-inner{width:100%;max-width:1240px;align-items:stretch;text-align:left}
+    .hero-cols{flex:1;display:grid;grid-template-columns:.92fr 1.08fr;gap:96px;align-items:center}
+    .hero-left{align-items:flex-start;justify-content:center}
+    .hero-left .hero-mark{margin-top:0}
+    .hero-left .hero-rule{display:none}
+    .hero-right{align-items:center;text-align:center}
+    .hero-right .lede{margin:22px 0 0;max-width:100%;text-align:center}
+    .hero-right .hero-actions{margin-top:22px;justify-content:center}
+    .hero-right .hero-eyebrow{margin:22px 0 0;justify-content:center;text-align:center}
+    .hero-values{width:100%}
+    .hero-values li{padding:24px 24px 26px 0}
+    .hero-values li + li{padding-left:36px}
+  }
+
   /* ---------- Focus & motion ---------- */
   a:focus-visible,button:focus-visible{outline:1px solid rgba(214,222,236,.6);outline-offset:3px}
   @media (prefers-reduced-motion: reduce){
@@ -529,18 +552,24 @@
   <!-- Hero -->
   <section class="hero" id="hero">
     <div class="wrap hero-inner">
-      <div class="hero-mark" role="img" aria-label="ZENT CORPORATION">
-        <span class="zm">ZENT</span>
-        <span class="zs">CORPORATION</span>
+      <div class="hero-cols">
+        <div class="hero-left">
+          <div class="hero-mark" role="img" aria-label="ZENT CORPORATION">
+            <span class="zm">ZENT</span>
+            <span class="zs">CORPORATION</span>
+          </div>
+          <span class="hero-rule" aria-hidden="true"></span>
+        </div>
+        <div class="hero-right">
+          <h1>균형과 안정, 그리고 최고를 향한 투자</h1>
+          <p class="lede">주식회사 젠트코퍼레이션은 ‘정점(zenith)’과 ‘중심(center)’에서 이름을 얻은 글로벌 투자법인입니다. 흔들리지 않는 중심과 더 높은 기준을 함께 지향합니다.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#contact">투자 문의 <span class="arr">→</span></a>
+            <a class="btn btn-ghost" href="#about">회사 소개 보기</a>
+          </div>
+          <p class="hero-eyebrow"><span>GLOBAL INVESTMENT CORPORATION</span></p>
+        </div>
       </div>
-      <span class="hero-rule" aria-hidden="true"></span>
-      <h1>균형과 안정, 그리고 최고를 향한 투자</h1>
-      <p class="lede">주식회사 젠트코퍼레이션은 ‘정점(zenith)’과 ‘중심(center)’에서 이름을 얻은 글로벌 투자법인입니다. 흔들리지 않는 중심과 더 높은 기준을 함께 지향합니다.</p>
-      <div class="hero-actions">
-        <a class="btn btn-solid" href="#contact">투자 문의 <span class="arr">→</span></a>
-        <a class="btn btn-ghost" href="#about">회사 소개 보기</a>
-      </div>
-      <p class="hero-eyebrow"><span>GLOBAL INVESTMENT CORPORATION</span></p>
       <ul class="hero-values">
         <li><span class="v-no">01</span><span class="v-en">BALANCE</span><span class="v-ko">균형</span></li>
         <li><span class="v-no">02</span><span class="v-en">STABILITY</span><span class="v-ko">안정</span></li>
@@ -763,7 +792,42 @@
     viewportMeta.setAttribute('content', pc ? VIEW_PC : VIEW_MOBILE);
     viewLabel.textContent = pc ? '모바일 버전으로 보기' : 'PC 버전 보기';
     viewSwitch.setAttribute('aria-label', viewLabel.textContent);
+    requestAnimationFrame(fitHeroEyebrow);
+    setTimeout(fitHeroEyebrow, 120);
   }
+
+  /* 히어로 영문 문구(GLOBAL INVESTMENT CORPORATION): 두 버튼(.hero-actions)의 왼쪽 끝~오른쪽 끝에 글자 양끝을 정확히 맞춘다 */
+  var heroEyebrow = document.querySelector('.hero-eyebrow');
+  var heroEyebrowTxt = heroEyebrow ? heroEyebrow.querySelector('span') : null;
+  var heroActions = document.querySelector('.hero-actions');
+  function fitHeroEyebrow() {
+    if (!heroEyebrow || !heroEyebrowTxt || !heroActions) return;
+    var btns = heroActions.querySelectorAll('.btn');
+    if (!btns.length) return;
+    var first = btns[0].getBoundingClientRect();
+    var last = btns[btns.length - 1].getBoundingClientRect();
+    var target = last.right - first.left;
+    if (target <= 0) return;
+    heroEyebrowTxt.style.letterSpacing = '0px';
+    heroEyebrowTxt.style.marginRight = '0px';
+    var natural = heroEyebrowTxt.getBoundingClientRect().width;
+    var chars = heroEyebrowTxt.textContent.replace(/\s+$/, '').length;
+    var gaps = Math.max(1, chars - 1);
+    var fontSize = parseFloat(window.getComputedStyle(heroEyebrowTxt).fontSize) || 11;
+    var maxLs = fontSize * 0.65; /* 넓은 모바일 화면에서 자간이 과하게 벌어지지 않도록 0.65em 상한(초과 시 가운데 정렬만) */
+    var ls = (target - natural) / gaps;
+    var stretched = ls <= maxLs;
+    if (!stretched) ls = maxLs;
+    if (ls < 0) ls = 0; /* 버튼 폭보다 자연 폭이 넓으면 자간을 좁히지 않고 그대로 */
+    heroEyebrowTxt.style.letterSpacing = ls.toFixed(3) + 'px';
+    heroEyebrowTxt.style.marginRight = (-ls).toFixed(3) + 'px';
+    heroEyebrow.style.width = stretched ? target.toFixed(2) + 'px' : 'auto';
+  }
+  fitHeroEyebrow();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeroEyebrow);
+  window.addEventListener('load', fitHeroEyebrow);
+  window.addEventListener('resize', fitHeroEyebrow);
+  if (window.ResizeObserver && heroActions) { new ResizeObserver(fitHeroEyebrow).observe(heroActions); }
   applyViewMode(root.classList.contains('pc-mode'));
 
   function toggleViewMode() {
