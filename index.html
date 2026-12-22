@@ -327,9 +327,9 @@
   .profile dd a{color:#DFE5EF;border-bottom:1px solid rgba(200,210,228,.35);padding-bottom:2px;transition:border-color .2s,color .2s}
   .profile dd a:hover{color:#fff;border-color:#fff}
   .overview-left p{margin-top:22px;font-size:15.5px;line-height:1.9;color:#A8B4C8}
-  .overview-left .mini-mark{margin-top:46px;display:inline-flex;flex-direction:column;align-items:stretch;opacity:.9}
-  .overview-left .mini-mark .m-main{font-size:44px;font-weight:620;letter-spacing:.13em;margin-right:-.13em;line-height:1;text-align:center;color:#D6DDE9}
-  .overview-left .mini-mark .m-sub{font-size:9.5px;font-weight:560;letter-spacing:.646em;margin-right:-.646em;margin-top:-2.9px;position:relative;left:.1em;text-align:center;color:var(--silver-mid)}
+  .overview-left .mini-mark{margin-top:52px;display:inline-flex;flex-direction:column;align-items:stretch;opacity:.9}
+  .overview-left .mini-mark .m-main{font-size:32px;font-weight:620;letter-spacing:.13em;margin-right:-.13em;line-height:1;text-align:center;color:#D6DDE9}
+  .overview-left .mini-mark .m-sub{font-size:6.91px;font-weight:560;letter-spacing:.6925em;margin-right:-.6925em;margin-top:-2.11px;position:relative;left:.1em;text-align:center;color:var(--silver-mid)}
 
   /* Contact */
   #contact{
@@ -363,7 +363,7 @@
   .foot-brand b{font-size:14px;font-weight:620;letter-spacing:.18em}
   .foot-brand span{font-size:9px;letter-spacing:.34em;color:var(--silver-mid)}
   .foot-copy{font-size:11.5px;color:#6F7E98;letter-spacing:.02em;line-height:1.7}
-  .foot-links{display:flex;gap:22px;font-size:11.5px;color:#8291AA}
+  .foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:11.5px;color:#8291AA}
   .foot-links a:hover{color:#C6CEDD}
 
   /* Footer — PC / Mobile view switch */
@@ -452,12 +452,12 @@
     .principle .p-title{grid-column:2;font-size:17px}
     .principle .p-desc{grid-column:2;font-size:14px;margin-top:4px}
 
-    .overview-grid{grid-template-columns:1fr;gap:34px}
+    .overview-grid{grid-template-columns:1fr;gap:16px}
     .profile .row{grid-template-columns:96px 1fr;gap:14px;padding:16px 0}
     .profile dd{font-size:14.5px}
-    .overview-left .mini-mark .m-main{font-size:36px}
-    .overview-left .mini-mark .m-sub{font-size:7.78px;letter-spacing:.693em;margin-right:-.693em;margin-top:-2.2px;left:0}
-    .overview-left .mini-mark{margin-top:12px}
+    .overview-left .mini-mark .m-main{font-size:28px}
+    .overview-left .mini-mark .m-sub{font-size:6.05px;letter-spacing:.7145em;margin-right:-.7145em;margin-top:-1.71px;left:0}
+    .overview-left .mini-mark{margin-top:22px}
 
     #contact{padding:84px 0 80px}
     #contact h2{font-size:27px}
@@ -467,7 +467,7 @@
 
     .site-footer .wrap{flex-direction:column;align-items:flex-start;gap:14px;padding-top:6px}
     .site-footer .foot-bottom{flex-direction:row;align-items:center;justify-content:flex-end;gap:0;margin-top:16px;padding-top:14px}
-    .foot-links{gap:18px}
+    .foot-links{gap:8px 18px}
   }
 
   /* 중간 폭(430~820px): 모바일 CORPORATION 자간을 살짝 넓혀 ZENT 양끝에 맞춘다 */
@@ -697,7 +697,9 @@
     <p class="foot-copy">주식회사 젠트코퍼레이션 · ZENT CORPORATION Co., Ltd. · 대표이사 조성균 · 전라남도 여수시<br>© 2026 ZENT CORPORATION Co., Ltd. All rights reserved.</p>
     <div class="foot-links">
       <a href="#about">회사 소개</a>
+      <a href="#values">핵심 가치</a>
       <a href="#principles">투자 원칙</a>
+      <a href="#overview">법인 개요</a>
       <a href="#contact">문의</a>
     </div>
   </div>
