@@ -802,6 +802,14 @@
   var heroActions = document.querySelector('.hero-actions');
   function fitHeroEyebrow() {
     if (!heroEyebrow || !heroEyebrowTxt || !heroActions) return;
+    /* 모바일(<=820px, html.pc-mode 아님): 양끝 맞춤을 적용하지 않고 CSS의 원래 자간·가운데 정렬로 되돌린다 */
+    var desktopLayout = root.classList.contains('pc-mode') || window.innerWidth > 820;
+    if (!desktopLayout) {
+      heroEyebrowTxt.style.letterSpacing = '';
+      heroEyebrowTxt.style.marginRight = '';
+      heroEyebrow.style.width = '';
+      return;
+    }
     var btns = heroActions.querySelectorAll('.btn');
     if (!btns.length) return;
     var first = btns[0].getBoundingClientRect();
