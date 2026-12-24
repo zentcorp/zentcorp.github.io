@@ -326,11 +326,7 @@
   .profile dd .en{display:block;font-size:13px;color:var(--txt-2);margin-top:4px;letter-spacing:.01em}
   .profile dd a{color:#DFE5EF;border-bottom:1px solid rgba(200,210,228,.35);padding-bottom:2px;transition:border-color .2s,color .2s}
   .profile dd a:hover{color:#fff;border-color:#fff}
-  .ov-quote{margin:26px 0 0;padding:2px 0 2px 18px;border-left:1px solid rgba(206,216,234,.34)}
-  .ov-quote-line{font-size:17px;line-height:1.5;font-style:italic;font-weight:430;letter-spacing:.012em;color:#BEC9DB}
-  .ov-quote-sub{margin-top:8px;font-size:10.5px;font-weight:540;letter-spacing:.26em;line-height:1.5;color:var(--silver-mid)}
-  .overview-left .ov-body{margin-top:22px;font-size:15.5px;line-height:1.9;color:#A8B4C8}
-  .overview-left .ov-body .mo-br{display:none}
+  .overview-left p{margin-top:22px;font-size:15.5px;line-height:1.9;color:#A8B4C8}
 
   /* Contact */
   #contact{
@@ -454,9 +450,6 @@
     .principle .p-desc{grid-column:2;font-size:14px;margin-top:4px}
 
     .overview-grid{grid-template-columns:1fr;gap:16px}
-    .ov-quote{margin-top:22px;padding-left:15px}
-    .ov-quote-line{font-size:16px}
-    .overview-left .ov-body br.pc-br{display:none}
     .profile .row{grid-template-columns:96px 1fr;gap:14px;padding:16px 0}
     .profile dd{font-size:14.5px}
 
@@ -469,17 +462,6 @@
     .site-footer .wrap{flex-direction:column;align-items:flex-start;gap:14px;padding-top:6px}
     .site-footer .foot-bottom{flex-direction:row;align-items:center;justify-content:flex-end;gap:0;margin-top:16px;padding-top:14px}
     .foot-links{gap:8px 18px}
-  }
-
-  /* 좁은 모바일(429px 이하): 법인 개요 본문을 3줄로 균형 있게 나눈다 */
-  @media (max-width:429px){
-    .overview-left .ov-body br.mo-br{display:inline}
-  }
-
-  /* 좁은 데스크톱·태블릿(821~1026px): 왼쪽 칸이 좁아 2줄 본문이 넘치므로 같은 3줄로 나눈다 */
-  @media (min-width:821px) and (max-width:1026px){
-    .overview-left .ov-body br.pc-br{display:none}
-    .overview-left .ov-body br.mo-br{display:inline}
   }
 
   /* 중간 폭(430~820px): 모바일 CORPORATION 자간을 살짝 넓혀 ZENT 양끝에 맞춘다 */
@@ -658,11 +640,7 @@
       <div class="overview-left">
         <span class="kicker">04 — CORPORATE PROFILE</span>
         <h2 class="sec-title">법인 개요</h2>
-        <blockquote class="ov-quote">
-          <p class="ov-quote-line">“Life is a C between B and D.”</p>
-          <p class="ov-quote-sub">Birth · Choice · Death</p>
-        </blockquote>
-        <p class="ov-body">주식회사 젠트코퍼레이션은 원칙과 <br class="mo-br">장기 관점을 지키는 <br class="pc-br">글로벌 투자법인으로서 <br class="mo-br">최선의 선택을 위한 최고의 파트너입니다.</p>
+        <p>주식회사 젠트코퍼레이션은 원칙과 장기 관점을 지키는<br>글로벌 투자법인입니다.</p>
       </div>
       <dl class="profile">
         <div class="row">
